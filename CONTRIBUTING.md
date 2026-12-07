@@ -1,11 +1,13 @@
 # How to contribute:
 
-1. Before making any changes, please check if there already is an issue describing what you want to
-do. If there isn't open an issue describing the change you wish to make.
+0. In the issue list, please check for issues with the label "help wanted" or "good first issue" to see things that need to be worked on.
+
+1. If you want to make a change that is not in the list, before making any changes, please check if there already is an issue describing what you want to
+do. If there isn't any, open an issue describing the change you wish to make.
 This allows others to assess whether the proposed change is beneficial and if it aligns
 with the project goals.
 
-2. Once your issue is reviewed, and if it is confirmed that your change would be useful,
+2. Once your issue is reviewed, and it is confirmed that your change would be useful,
 and no one else is currently working on it, you may proceed with a pull request (PR).
 
 3. When you start working on an issue leave a comment under that issue it so others know who is working on it.
@@ -32,12 +34,12 @@ resistors and capacitors don't need the Datasheet field.
 
 9. Please use the newest major release of KiCad.
 
-10. Don't hesitate to ask questions and ask for help. A good place to do that is `troubleshooting-and-help` forum channel on Discord.
+10. Don't hesitate to ask questions and ask for help. A good place to do that is the `troubleshooting-and-help` forum channel on Discord.
 
 11. Avoid massive pull requests that are hard to review. It is easier for
 everyone if you split your contribution into small, atomic pieces (within reason of course). That means: each commit should represent a single change/modification.
 
-12. Change only the files you need, e.g. if you made a change to the power schematic you probably don't have to commit changes to audio. This reduces clutter and git conflicts.
+12. Change and commit only the files you need, e.g. if you made a change to the power schematic you probably don't have to commit changes to audio. This reduces clutter and git conflicts.
 
 13. Write all text in English. 
 
@@ -47,7 +49,7 @@ everyone if you split your contribution into small, atomic pieces (within reason
 
 # Tasks to do
 
-Here is the [issues list](https://github.com/V3lectronics/SPIRIT/issues). You can filter them using the "good first issue" label.
+Here is the [issues list](https://github.com/V3lectronics/SPIRIT/issues). You can filter them using the "good first issue" and "help wanted" label.
 
 Ping `v_electronics` on Discord or send me an email if you want to discuss anything
 
